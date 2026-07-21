@@ -1,10 +1,12 @@
 ## salmon tomato pasta
 
-<img src="./aromatics-1.png" width="175" height="269"/>
-<img src="./aromatics-2.png" width="175" height="269"/>
-<img src="./sauce.png" width="175" height="269"/>
-<img src="./pasta.png" width="175" height="269"/>
-<img src="./plate.png" width="175" height="269"/>
+<div style="display: flex; gap: 10px;">
+  <img src="./aromatics-1.png" width="175" height="269" />
+  <img src="./aromatics-2.png" width="175" height="269" />
+  <img src="./sauce.png" width="175" height="269" />
+  <img src="./pasta.png" width="175" height="269" />
+  <img src="./plate.png" width="175" height="269" />
+</div>
 
 
 ## ingredients
@@ -42,8 +44,10 @@ chef: 10 minutes - https://www.youtube.com/watch?v=PwRLpBHbAAw.
 4. add garlic / dried chili / rosemary
 5. add cherry tomatoes
 
-<img src="./aromatics-1.png" width="200" height="269"/>
-<img src="./aromatics-2.png" width="200" height="269"/>
+<div style="display: flex; gap: 10px;">
+  <img src="./aromatics-1.png" width="200" height="269"/>
+  <img src="./aromatics-2.png" width="200" height="269"/>
+</div>
 
 
 ### knife work (2)
@@ -58,6 +62,8 @@ chef: 10 minutes - https://www.youtube.com/watch?v=PwRLpBHbAAw.
 4. add pasta
 5. add final touch of olive oil
 
-<img src="./sauce.png" width="200" height="269"/>
-<img src="./pasta.png" width="200" height="269"/>
-<img src="./plate.png" width="200" height="269"/>
+<div style="display: flex; gap: 10px;">
+  <img src="./sauce.png" width="200" height="269"/>
+  <img src="./pasta.png" width="200" height="269"/>
+  <img src="./plate.png" width="200" height="269"/>
+</div>
